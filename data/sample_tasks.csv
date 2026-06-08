@@ -1,0 +1,11 @@
+name,priority,deadline,duration,profit,skill,resource
+Design UI,5,4,2,90,frontend,designer
+Build API,4,7,3,120,backend,developer
+Database Schema,5,5,2,100,database,developer
+Testing,3,10,2,80,qa,tester
+Documentation,2,12,1,50,writing,writer
+Deployment,4,14,2,110,devops,developer
+Bug Fixing,5,9,2,95,backend,developer
+Analytics Dashboard,3,11,3,85,frontend,designer
+Security Review,4,13,2,100,security,developer
+Client Demo,5,15,1,130,presentation,manager

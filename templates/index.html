@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Scheduler Optimization System</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero glass">
+      <div>
+        <p class="eyebrow">DSA • Greedy • Heap • CP-SAT • Dashboard</p>
+        <h1>Task Scheduler Optimization System</h1>
+        <p class="subtitle">Assign tasks to an optimized timeline while minimizing lateness and maximizing profit under deadlines, priorities, dependencies, and working-hour rules.</p>
+        <div class="actions">
+          <button id="loadSample">Load Sample Tasks</button>
+          <button id="addTask" class="secondary">Add Task</button>
+          <button id="runScheduler" class="primary">Run Optimization</button>
+        </div>
+      </div>
+      <div class="metric-card">
+        <span>Best for</span>
+        <strong>GitHub Proof of Work</strong>
+        <small>Backend + DSA + UI/UX + Optimization</small>
+      </div>
+    </section>
+
+    <section class="grid-two">
+      <div class="panel glass">
+        <div class="panel-header">
+          <h2>Task Input</h2>
+          <div class="controls">
+            <label>Algorithm
+              <select id="algorithm">
+                <option value="greedy">Greedy Heap Baseline</option>
+                <option value="cpsat">CP-SAT Solver</option>
+              </select>
+            </label>
+            <label>Working Hours/Day
+              <input id="workingHours" type="number" min="1" max="24" value="8" />
+            </label>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="taskTable">
+            <thead>
+              <tr>
+                <th>Name</th><th>Priority</th><th>Deadline</th><th>Duration</th><th>Profit</th><th>Skill</th><th>Resource</th><th>Depends On</th><th></th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel glass">
+        <h2>Performance Report</h2>
+        <div id="summaryCards" class="summary-grid"></div>
+        <div class="download-row">
+          <a href="/download/csv">Download CSV</a>
+          <a href="/download/txt">Download Text Report</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel glass">
+      <h2>Optimized Execution Timeline</h2>
+      <div id="timelineChart"></div>
+      <div class="table-wrap">
+        <table id="resultTable">
+          <thead>
+            <tr><th>Order</th><th>Task</th><th>Start</th><th>Finish</th><th>Deadline</th><th>Status</th><th>Lateness</th><th>Earned Profit</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel glass learning">
+      <h2>How the System Works</h2>
+      <div class="workflow">
+        <span>Task Input</span><span>→</span><span>Validation</span><span>→</span><span>Deadline/Priority Sorting</span><span>→</span><span>Heap Selection</span><span>→</span><span>Timeline</span><span>→</span><span>Report</span>
+      </div>
+    </section>
+  </main>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
